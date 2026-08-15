@@ -6,6 +6,10 @@
 
   <p><strong>Simple operational insights for teams managing assets in different places.</strong></p>
 
+  <a href="https://www.linkedin.com/company/valtiren-systems/">LinkedIn</a> ·
+  <a href="https://join.slack.com/t/valtiren-systems/shared_invite/zt-401pvx5v9-8Lo~ihaZAvNoIpE5bzYy2Q">Slack</a> ·
+  <a href="mailto:hello@valtirensystems.com">Contact</a>
+
 </div>
 
 <br>
@@ -14,6 +18,37 @@ We build software that brings live operational and location data into one place,
 
 Not a GIS company. Not an IoT company. A platform that puts both to work together.
 
+## What we build
+
+- **Location-aware monitoring**: every connected asset, sensor, and site on one live map, not a spreadsheet
+- **Hardware-agnostic integrations**: built to work with the sensors, meters, and systems already in the field, no rip-and-replace
+- **AI-assisted operations**: anomaly detection, predictive maintenance, and plain-language reporting layered on top of real-time data
+
+## Focus areas
+
+![GIS](https://img.shields.io/badge/-GIS-2989D2?style=flat-square&labelColor=0B1626)
+![IoT & Industrial](https://img.shields.io/badge/-IoT%20%26%20Industrial-2989D2?style=flat-square&labelColor=0B1626)
+![Cloud Platforms](https://img.shields.io/badge/-Cloud%20Platforms-2989D2?style=flat-square&labelColor=0B1626)
+![Applied AI](https://img.shields.io/badge/-Applied%20AI-2989D2?style=flat-square&labelColor=0B1626)
+
+We work primarily with organizations in:
+
+- 💧 **Utilities**: water, solar & electric
+- 🏭 **Industrial & manufacturing**
+- 🌎 **Environmental & municipal infrastructure**
+
+## How we work
+
+We start by solving one real operational problem instead of trying to change everything at once. 
+What we build then becomes a reusable platform that can grow with the team and work for others too.
+
+
+## Get in touch
+
+We’d rather hear about a real operational problem you’re dealing with than pitch you a platform.
+If you have something in mind, feel free to reach out.
+
+<br>
 
 <div align="center">
   <sub>&copy; 2026 Valtiren Systems</sub>
