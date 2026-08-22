@@ -7,8 +7,9 @@
   <p><strong>Simple operational insights for teams managing assets in different places.</strong></p>
 
   <a href="https://www.linkedin.com/company/valtiren-systems/">LinkedIn</a> ·
+  <a href="https://valtiren-systems.com/">Website</a> ·
   <a href="https://join.slack.com/t/valtiren-systems/shared_invite/zt-401pvx5v9-8Lo~ihaZAvNoIpE5bzYy2Q">Slack</a> ·
-  <a href="mailto:hello@valtirensystems.com">Contact</a>
+  <a href="mailto:valtirensystems@gmail.com">Email</a>
 
 </div>
 
