@@ -10,8 +10,8 @@
   <a href="https://valtiren-systems.com/">Website</a> ·
   <a href="https://join.slack.com/t/valtiren-systems/shared_invite/zt-401pvx5v9-8Lo~ihaZAvNoIpE5bzYy2Q">Slack</a> ·
   <a href="https://discord.gg/yhKnN9nUGe">Discord</a> ·
+  <a href="https://griv.io/valtiren-systems">Griv</a> ·
   <a href="mailto:valtirensystems@gmail.com">Email</a>
-  
 
 </div>
 
