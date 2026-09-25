@@ -1,0 +1,9 @@
+I intend to display an animated video on the first page of the company website.
+
+Analyze the attached materials and replace them with suitable animated videos.
+
+Remove the text sections from the front of the screen and modify it to appear as a utility project rather than a healthcare project.
+
+Compose all elements using angular, non-rounded elements. 
+
+make a new video from the result
